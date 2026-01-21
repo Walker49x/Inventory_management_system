@@ -1,0 +1,15 @@
+spring:
+  profiles:
+    active: @activeProfile@
+  datasource:
+    url: jdbc:h2:mem:layered
+  jpa:
+    defer-datasource-initialization: true
+springdoc:
+  api-docs:
+    path: /api-docs
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
